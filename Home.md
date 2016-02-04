@@ -5,7 +5,7 @@
 -	aggiornamenti;
 -	mailing list per la comunicazione degli aggiornamenti (get-it-sk@googlegroups.com e https://groups.google.com)	
 -	in Get-It far comparire segnalazione di aggiornamento;
--	disabilitare le operazioni di deleteObs by Id e altre operazioni;
+-	disabilitare le operazioni SOS quali (DeleteObservation, GetObservationById v1.0 e v2.0);
 -	risolvere tutti i problemi dei Get-It:
 1.	CNR - ISMAR Lesina (http://sk.fg.ismar.cnr.it) → SM
 2.	CNR - ISMAR La Spezia (http://sk.sp.ismar.cnr.it) → non funzionante
