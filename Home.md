@@ -3,11 +3,7 @@
 -	verificare che i log siano in modalità operativa e non di sviluppo;
 -	mappe di bing;
 -	aggiornamenti;
--	mailing list per la comunicazione degli aggiornamenti (get-it-sk@googlegroups.com e https://groups.google.com);
-1.	Menashe' Eliezer <meliezer@ogs.trieste.it>, Elena Partescano <epartescano@ogs.trieste.it>, Alessandra Giorgetti <agiorgetti@ogs.trieste.it> 
-2.	…
-3.	Alvise Papa <alvise.papa@comune.venezia.it>, Luca Battaggia <luca.battaggia@comune.venezia.it>
-4.	
+-	mailing list per la comunicazione degli aggiornamenti (get-it-sk@googlegroups.com e https://groups.google.com)	
 -	in Get-It far comparire segnalazione di aggiornamento;
 -	disabilitare le operazioni di deleteObs by Id e altre operazioni;
 -	risolvere tutti i problemi dei Get-It:
